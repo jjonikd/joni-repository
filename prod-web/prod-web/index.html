@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página de Educación</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Pagina prod-web de la Clase 7</h1>
+        <button id="openModalBtn">Registro Alumno</button>
+    </header>
+
+    <main>
+        <h2>Bienvenido a la plataforma de la pagina web de la Clase 7</h2>
+        <p>El acceso a esta pagina es a nivel global desde cualquier parte de la infra</p>
+
+        <div id="datosAlumno">
+            <!-- Aquí se mostrarán los datos del alumno -->
+        </div>
+    </main>
+
+    <!-- Modal para ingresar datos del alumno -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Formulario de Registro Alumno</h2>
+            <form id="alumnoForm">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="apellido">Apellido:</label>
+                <input type="text" id="apellido" name="apellido" required>
+
+                <label for="correo">Correo:</label>
+                <input type="email" id="correo" name="correo" required>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>Desarrollado por Lucas G. Ferreyra, Profesor de Tecnología.</p>
+        <p>Contacto: <a href="mailto:lucas.ferreyra@educacion.com">lucas.ferreyra@educacion.com</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
